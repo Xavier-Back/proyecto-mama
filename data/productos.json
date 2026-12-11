@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "nombre": "Gaseosa Coca-Cola",
+    "categoria": "Gaseosas",
+    "presentacionInicial": "15 display",
+    "precioVenta": 4000,
+    "inversionInicial": 450000,
+    "stock": 180,
+    "unidadesVendidas": 0,
+    "totalVendido": 0
+  },
+  {
+    "id": 2,
+    "nombre": "Juguito Hit",
+    "categoria": "Jugos Hit",
+    "presentacionInicial": "7 display",
+    "precioVenta": 4000,
+    "inversionInicial": 210000,
+    "stock": 84,
+    "unidadesVendidas": 0,
+    "totalVendido": 0
+  },
+  {
+    "id": 3,
+    "nombre": "Cerveza",
+    "categoria": "Cervezas",
+    "presentacionInicial": "5 Caja",
+    "precioVenta": 5000,
+    "inversionInicial": 500000,
+    "stock": 150,
+    "unidadesVendidas": 0,
+    "totalVendido": 0
+  },
+  {
+    "id": 4,
+    "nombre": "Bretaña",
+    "categoria": "Gaseosas",
+    "presentacionInicial": "1 display",
+    "precioVenta": 4000,
+    "inversionInicial": 58000,
+    "stock": 24,
+    "unidadesVendidas": 0,
+    "totalVendido": 0
+  },
+  {
+    "id": 5,
+    "nombre": "Squash",
+    "categoria": "Bebidas",
+    "presentacionInicial": "2 display",
+    "precioVenta": 5000,
+    "inversionInicial": 60000,
+    "stock": 24,
+    "unidadesVendidas": 0,
+    "totalVendido": 0
+  },
+  {
+    "id": 6,
+    "nombre": "Colombiana",
+    "categoria": "Gaseosas",
+    "presentacionInicial": "2 display",
+    "precioVenta": 5000,
+    "inversionInicial": 60000,
+    "stock": 30,
+    "unidadesVendidas": 0,
+    "totalVendido": 0
+  },
+  {
+    "id": 7,
+    "nombre": "Gaseosa Manzana (Postobón)",
+    "categoria": "Gaseosas",
+    "presentacionInicial": "2 display",
+    "precioVenta": 4000,
+    "inversionInicial": 60000,
+    "stock": 30,
+    "unidadesVendidas": 0,
+    "totalVendido": 0
+  },
+  {
+    "id": 8,
+    "nombre": "Cola Pola",
+    "categoria": "Bebidas",
+    "presentacionInicial": "2 display",
+    "precioVenta": 5000,
+    "inversionInicial": 116000,
+    "stock": 48,
+    "unidadesVendidas": 0,
+    "totalVendido": 0
+  }
+]

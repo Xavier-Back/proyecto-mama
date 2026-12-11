@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Control de Bebidas e Inventario Local</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Venta Local</h1>
+      <p class="subtitulo">Cada bebida lleva su propia sumatoria de ventas, descuenta stock e indica su inversión</p>
+    </div>
+    <div class="acciones-top">
+      <button id="btn-abrir-panel" class="btn btn-primario">Panel de Control</button>
+      <button id="btn-bloquear-panel" class="btn btn-secundario oculto">Bloquear Panel</button>
+    </div>
+  </header>
+
+  <div id="alerta" class="alerta oculto"></div>
+
+  <section class="grid-resumen">
+    <div class="card stat">
+      <span>Total General Vendido</span>
+      <strong id="gen-vendido" class="texto-verde">$0</strong>
+    </div>
+    <div class="card stat">
+      <span>Unidades Vendidas (Total)</span>
+      <strong id="gen-unidades">0</strong>
+    </div>
+    <div class="card stat">
+      <span>Stock Total Restante</span>
+      <strong id="gen-stock">0</strong>
+    </div>
+    <div class="card stat">
+      <span>Inversión Total (Cerveza + Bebidas)</span>
+      <strong id="gen-inversion">$0</strong>
+    </div>
+  </section>
+
+  <section id="vista-venta" class="card">
+    <div class="cabecera-seccion">
+      <h2>Venta por Producto (Acumulado Individual)</h2>
+      <span id="info-inversion-bloques" class="badge">Cerveza: $400.000 | Otras bebidas: $837.500</span>
+    </div>
+    <div id="grid-productos" class="grid-productos"></div>
+  </section>
+
+  <section id="bloque-login-panel" class="card oculto">
+    <h2>Acceso al Panel de Control</h2>
+    <p class="ayuda">Ingresa la contraseña para registrar compras al por mayor y ver el detalle completo.</p>
+    <form id="form-login-panel" class="form-inline">
+      <input type="password" id="input-password-panel" placeholder="Contraseña del panel" required />
+      <button type="submit" class="btn btn-exito">Entrar al Panel</button>
+      <button type="button" id="btn-cancelar-login" class="btn btn-secundario">Cancelar</button>
+    </form>
+  </section>
+
+  <section id="vista-panel-control" class="oculto">
+    <div class="card">
+      <h3>Surtir Inventario / Compra al Por Mayor</h3>
+      <form id="form-compra-mayorista" class="form-inline">
+        <select id="compra-producto" required></select>
+        <input type="number" id="compra-cantidad" min="1" step="1" placeholder="Unidades compradas" required />
+        <input type="number" id="compra-total" min="1" step="1" placeholder="Costo total pagado (COP)" required />
+        <button type="submit" class="btn btn-exito">Registrar Compra</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h3>Detalle de Inversión y Ventas por Producto</h3>
+      <div class="tabla-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Producto</th>
+              <th>Precio</th>
+              <th>Stock</th>
+              <th>Vendidas</th>
+              <th>Total Vendido</th>
+              <th>Inversión</th>
+              <th>Falta Recuperar</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-detalle-productos"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Historial de Movimientos</h3>
+      <div class="tabla-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Fecha</th>
+              <th>Tipo</th>
+              <th>Producto</th>
+              <th>Cant.</th>
+              <th>Total COP</th>
+              <th>Acum. Producto</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-movimientos"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

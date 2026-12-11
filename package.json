@@ -1,0 +1,13 @@
+{
+  "name": "control-inventario",
+  "version": "1.0.0",
+  "description": "API y Web local de control de inventario y ventas de bebidas a $4.000 COP con panel protegido por contraseña y cookie.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2"
+  }
+}
